@@ -1,0 +1,50 @@
+.background{
+  width: 300px;
+  align-items: center;
+  background-color: rgb(246, 245, 233);
+  padding: 10px;
+  margin: auto;
+
+}
+
+h1{
+    text-align: center;
+    width: -webkit-fill-available;
+    margin: revert;
+}
+
+.content{
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.button{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 10px;
+    padding: 10px;
+    border: transparent;
+    color: #ffffff;
+}
+.inc{
+  background-color: rgb(239, 114, 108);
+  box-shadow: 0px 5px 0px rgb(233, 76, 86);
+}
+.dec{
+  background-color: rgb(115, 186, 245);
+  box-shadow: 0px 5px 0px rgb(80, 143, 231);
+}
+.res{
+  background-color: rgb(169, 169, 169);
+  box-shadow: 0px 5px 0px rgb(107, 107, 107);
+  border-radius: 5px;
+  width: 240px;
+  height: 50px;
+}
+
+button:active{
+  transform: translateY(4px);
+}
+
+

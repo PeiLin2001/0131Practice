@@ -1,0 +1,16 @@
+<div class="all">
+
+<h1>Level:{{level}}</h1>
+<button (click)="inc()">upgrade</button>
+<button (click)="dec()">down level</button>
+<h3>attack:{{i}}</h3>
+<h3>defense:{{j}}</h3>
+<input type="number" [(ngModel)]=changelevel >
+<br><br>
+<button (click)="cal()">calculate</button>
+<br><br>
+<button (click)="rev()">revise</button>
+
+</div>
+
+<router-outlet/>
